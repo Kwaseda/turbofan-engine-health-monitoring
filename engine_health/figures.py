@@ -101,8 +101,9 @@ def draw_engines(folder: Path, validation: dict, final: str, target: Path) -> No
     axes[0, 0].set_ylabel("Drift, all sensors")
     axes[1, 0].set_ylabel("Drift, one sensor")
     axes[2, 0].set_ylabel("Cycles left")
-    axes[2, 1].legend(loc="upper right")
     figure.tight_layout()
+    handles, labels = axes[2, 0].get_legend_handles_labels()
+    figure.legend(handles, labels, loc="lower center", ncols=2, bbox_to_anchor=(0.5, -0.04))
     figure.savefig(target)
     plt.close(figure)
 
@@ -154,16 +155,7 @@ def draw_predictions(test: dict, target: Path) -> None:
         axis.set_title(f"{subset}\n{final['inside_range']} of {final['engines']} inside the range")
         axis.set_xlabel("True cycles left")
     axes[0].set_ylabel("Predicted cycles left")
-    axes[0].text(
-        150,
-        158,
-        "perfect",
-        color=GREY,
-        rotation=45,
-        ha="center",
-        va="center",
-        rotation_mode="anchor",
-    )
+    axes[0].text(165, 146, "perfect", color=GREY)
     figure.tight_layout()
     figure.savefig(target)
     plt.close(figure)
