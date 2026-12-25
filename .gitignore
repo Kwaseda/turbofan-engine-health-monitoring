@@ -1,0 +1,7 @@
+data/
+models/
+study-materials/
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
