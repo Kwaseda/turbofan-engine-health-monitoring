@@ -1,0 +1,435 @@
+{
+ "detect": {
+  "100": {
+   "drift": {
+    "engines": 100,
+    "too_early": 5,
+    "enough_notice": 44,
+    "too_late": 37,
+    "no_alarm": 14,
+    "median_cycles_left": 29.0,
+    "tenth_percentile": 0.0
+   },
+   "same_age": {
+    "engines": 100,
+    "too_early": 5,
+    "enough_notice": 5,
+    "too_late": 1,
+    "no_alarm": 89,
+    "median_cycles_left": 0.0,
+    "tenth_percentile": 0.0
+   },
+   "limits": [
+    2.14,
+    2.88,
+    2.04,
+    2.04,
+    1.86
+   ]
+  },
+  "125": {
+   "drift": {
+    "engines": 100,
+    "too_early": 6,
+    "enough_notice": 66,
+    "too_late": 27,
+    "no_alarm": 1,
+    "median_cycles_left": 46.0,
+    "tenth_percentile": 17.0
+   },
+   "same_age": {
+    "engines": 100,
+    "too_early": 5,
+    "enough_notice": 6,
+    "too_late": 6,
+    "no_alarm": 83,
+    "median_cycles_left": 0.0,
+    "tenth_percentile": 0.0
+   },
+   "limits": [
+    1.76,
+    1.48,
+    1.36,
+    1.38,
+    1.34
+   ]
+  },
+  "150": {
+   "drift": {
+    "engines": 100,
+    "too_early": 6,
+    "enough_notice": 78,
+    "too_late": 16,
+    "no_alarm": 0,
+    "median_cycles_left": 54.5,
+    "tenth_percentile": 27.0
+   },
+   "same_age": {
+    "engines": 100,
+    "too_early": 5,
+    "enough_notice": 9,
+    "too_late": 7,
+    "no_alarm": 79,
+    "median_cycles_left": 0.0,
+    "tenth_percentile": 0.0
+   },
+   "limits": [
+    1.34,
+    1.3,
+    1.1,
+    1.14,
+    1.12
+   ]
+  }
+ },
+ "predict": {
+  "mean": {
+   "rmse_whole_life": 85.03515218887597,
+   "rmse_within_cap": 47.71976871593458,
+   "mae_within_cap": 39.47580411147768,
+   "nasa_per_cut_within_cap": 803.8610758765319,
+   "seeds": [
+    47.71976871593458
+   ],
+   "range": [
+    [
+     -75.73666177190407,
+     132.1017640171628
+    ],
+    [
+     -75.73666177190407,
+     132.1017640171628
+    ],
+    [
+     -75.73666177190407,
+     132.1017640171628
+    ]
+   ]
+  },
+  "age": {
+   "rmse_whole_life": 78.39278824725572,
+   "rmse_within_cap": 42.97959937993523,
+   "mae_within_cap": 35.55793009716223,
+   "nasa_per_cut_within_cap": 356.668666584485,
+   "seeds": [
+    42.97959937993523
+   ],
+   "range": [
+    [
+     -29.96302107121619,
+     91.97558151627894
+    ],
+    [
+     -71.03983937266486,
+     99.8779495650089
+    ],
+    [
+     -22.718959063502126,
+     136.82436665198566
+    ]
+   ]
+  },
+  "linear": {
+   "rmse_whole_life": 62.11868849271456,
+   "rmse_within_cap": 16.335124546230272,
+   "mae_within_cap": 13.336523730987034,
+   "nasa_per_cut_within_cap": 4.94348701233844,
+   "seeds": [
+    16.335124546230272
+   ],
+   "range": [
+    [
+     -16.60176687322268,
+     9.0
+    ],
+    [
+     -26.906909106423953,
+     30.556796436223735
+    ],
+    [
+     -12.76220753362529,
+     147.70412873655417
+    ]
+   ]
+  },
+  "svr": {
+   "rmse_whole_life": 61.280138763272845,
+   "rmse_within_cap": 12.883883735650308,
+   "mae_within_cap": 9.222530519384398,
+   "nasa_per_cut_within_cap": 3.1139913451671157,
+   "seeds": [
+    12.883883735650308
+   ],
+   "range": [
+    [
+     -7.138852525949531,
+     5.602298318884401
+    ],
+    [
+     -20.91231562172494,
+     25.070531590985095
+    ],
+    [
+     -17.655633117413856,
+     142.28756947101448
+    ]
+   ]
+  },
+  "lstm": {
+   "rmse_whole_life": 61.77591326289194,
+   "rmse_within_cap": 14.539467897075324,
+   "mae_within_cap": 10.126841390930375,
+   "nasa_per_cut_within_cap": 4.907103353804522,
+   "seeds": [
+    14.907425315038502,
+    14.471566197795525,
+    14.239412178391945
+   ],
+   "range": [
+    [
+     -6.246542856097221,
+     6.434600353240967
+    ],
+    [
+     -21.199769151210784,
+     33.924255037307745
+    ],
+    [
+     -20.588668155670163,
+     142.03630423545835
+    ]
+   ]
+  },
+  "lstm_late_x2": {
+   "rmse_whole_life": 62.91503707107923,
+   "rmse_within_cap": 13.658266768125864,
+   "mae_within_cap": 9.482583495994183,
+   "nasa_per_cut_within_cap": 3.346536211429827,
+   "seeds": [
+    13.896979761407438,
+    13.596553188283965,
+    13.481267354686194
+   ],
+   "range": [
+    [
+     -4.677478194236755,
+     8.588747429847713
+    ],
+    [
+     -18.228902745246888,
+     39.68000848293304
+    ],
+    [
+     -14.15768911242485,
+     149.3095153272153
+    ]
+   ]
+  }
+ },
+ "leaky_split": {
+  "rmse_whole_life": 59.791151115159636,
+  "rmse_within_cap": 10.832969283938414,
+  "mae_within_cap": 7.60640613521742,
+  "nasa_per_cut_within_cap": 2.1259139270582237
+ },
+ "diagnose": {
+  "group_sizes": {
+   "compressor": 56,
+   "fan": 44
+  },
+  "median_life": {
+   "compressor": 193.0,
+   "fan": 286.5
+  },
+  "at_alarm": {
+   "bypass_ratio": {
+    "engines": 99,
+    "agree": 94,
+    "undecided": 5,
+    "disagree": 0,
+    "compressor": 55,
+    "compressor_agree": 54,
+    "fan": 44,
+    "fan_agree": 40
+   },
+   "nearest_group": {
+    "engines": 99,
+    "agree": 55,
+    "undecided": 0,
+    "disagree": 44,
+    "compressor": 55,
+    "compressor_agree": 55,
+    "fan": 44,
+    "fan_agree": 0
+   }
+  },
+  "by_cycles_left": {
+   "bypass_ratio": {
+    "150": {
+     "engines": 75,
+     "agree": 12,
+     "undecided": 63,
+     "disagree": 0,
+     "compressor": 31,
+     "compressor_agree": 2,
+     "fan": 44,
+     "fan_agree": 10
+    },
+    "125": {
+     "engines": 92,
+     "agree": 17,
+     "undecided": 75,
+     "disagree": 0,
+     "compressor": 48,
+     "compressor_agree": 3,
+     "fan": 44,
+     "fan_agree": 14
+    },
+    "100": {
+     "engines": 100,
+     "agree": 39,
+     "undecided": 61,
+     "disagree": 0,
+     "compressor": 56,
+     "compressor_agree": 11,
+     "fan": 44,
+     "fan_agree": 28
+    },
+    "75": {
+     "engines": 100,
+     "agree": 59,
+     "undecided": 41,
+     "disagree": 0,
+     "compressor": 56,
+     "compressor_agree": 19,
+     "fan": 44,
+     "fan_agree": 40
+    },
+    "50": {
+     "engines": 100,
+     "agree": 91,
+     "undecided": 9,
+     "disagree": 0,
+     "compressor": 56,
+     "compressor_agree": 47,
+     "fan": 44,
+     "fan_agree": 44
+    },
+    "25": {
+     "engines": 100,
+     "agree": 100,
+     "undecided": 0,
+     "disagree": 0,
+     "compressor": 56,
+     "compressor_agree": 56,
+     "fan": 44,
+     "fan_agree": 44
+    },
+    "0": {
+     "engines": 100,
+     "agree": 100,
+     "undecided": 0,
+     "disagree": 0,
+     "compressor": 56,
+     "compressor_agree": 56,
+     "fan": 44,
+     "fan_agree": 44
+    }
+   },
+   "nearest_group": {
+    "150": {
+     "engines": 75,
+     "agree": 31,
+     "undecided": 0,
+     "disagree": 44,
+     "compressor": 31,
+     "compressor_agree": 31,
+     "fan": 44,
+     "fan_agree": 0
+    },
+    "125": {
+     "engines": 92,
+     "agree": 48,
+     "undecided": 0,
+     "disagree": 44,
+     "compressor": 48,
+     "compressor_agree": 48,
+     "fan": 44,
+     "fan_agree": 0
+    },
+    "100": {
+     "engines": 100,
+     "agree": 56,
+     "undecided": 0,
+     "disagree": 44,
+     "compressor": 56,
+     "compressor_agree": 56,
+     "fan": 44,
+     "fan_agree": 0
+    },
+    "75": {
+     "engines": 100,
+     "agree": 56,
+     "undecided": 0,
+     "disagree": 44,
+     "compressor": 56,
+     "compressor_agree": 56,
+     "fan": 44,
+     "fan_agree": 0
+    },
+    "50": {
+     "engines": 100,
+     "agree": 59,
+     "undecided": 0,
+     "disagree": 41,
+     "compressor": 56,
+     "compressor_agree": 56,
+     "fan": 44,
+     "fan_agree": 3
+    },
+    "25": {
+     "engines": 100,
+     "agree": 69,
+     "undecided": 0,
+     "disagree": 31,
+     "compressor": 56,
+     "compressor_agree": 56,
+     "fan": 44,
+     "fan_agree": 13
+    },
+    "0": {
+     "engines": 100,
+     "agree": 100,
+     "undecided": 0,
+     "disagree": 0,
+     "compressor": 56,
+     "compressor_agree": 56,
+     "fan": 44,
+     "fan_agree": 44
+    }
+   }
+  },
+  "one_fault_subset": {
+   "engines": 100,
+   "compressor": 98,
+   "undecided": 2
+  }
+ },
+ "knowing_the_fault": {
+  "rmse_within_cap": {
+   "not told": 12.883883735650308,
+   "called": 12.975694575248895,
+   "best case": 12.79034083968089
+  },
+  "change_when_called": {
+   "change": 0.09181083959858505,
+   "low": -0.09964447141489363,
+   "high": 0.26710350695002344
+  },
+  "change_best_case": {
+   "change": -0.09354289596942067,
+   "low": -0.15196574054119352,
+   "high": -0.028591895667874692
+  }
+ }
+}

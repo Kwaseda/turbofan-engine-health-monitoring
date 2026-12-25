@@ -1,0 +1,435 @@
+{
+ "detect": {
+  "100": {
+   "drift": {
+    "engines": 249,
+    "too_early": 13,
+    "enough_notice": 142,
+    "too_late": 88,
+    "no_alarm": 6,
+    "median_cycles_left": 42.0,
+    "tenth_percentile": 6.800000000000001
+   },
+   "same_age": {
+    "engines": 249,
+    "too_early": 12,
+    "enough_notice": 31,
+    "too_late": 30,
+    "no_alarm": 176,
+    "median_cycles_left": 0.0,
+    "tenth_percentile": 0.0
+   },
+   "limits": [
+    1.48,
+    1.5,
+    1.58,
+    1.48,
+    1.44
+   ]
+  },
+  "125": {
+   "drift": {
+    "engines": 249,
+    "too_early": 12,
+    "enough_notice": 188,
+    "too_late": 49,
+    "no_alarm": 0,
+    "median_cycles_left": 57.0,
+    "tenth_percentile": 22.8
+   },
+   "same_age": {
+    "engines": 249,
+    "too_early": 12,
+    "enough_notice": 54,
+    "too_late": 34,
+    "no_alarm": 149,
+    "median_cycles_left": 0.0,
+    "tenth_percentile": 0.0
+   },
+   "limits": [
+    1.04,
+    1.04,
+    1.26,
+    1.04,
+    0.98
+   ]
+  },
+  "150": {
+   "drift": {
+    "engines": 249,
+    "too_early": 14,
+    "enough_notice": 227,
+    "too_late": 8,
+    "no_alarm": 0,
+    "median_cycles_left": 80.0,
+    "tenth_percentile": 39.8
+   },
+   "same_age": {
+    "engines": 249,
+    "too_early": 12,
+    "enough_notice": 83,
+    "too_late": 34,
+    "no_alarm": 120,
+    "median_cycles_left": 5.0,
+    "tenth_percentile": 0.0
+   },
+   "limits": [
+    0.7,
+    0.72,
+    0.88,
+    0.74,
+    0.68
+   ]
+  }
+ },
+ "predict": {
+  "mean": {
+   "rmse_whole_life": 77.13015935729635,
+   "rmse_within_cap": 46.09510048411591,
+   "mae_within_cap": 38.03182595339344,
+   "nasa_per_cut_within_cap": 675.9564060402973,
+   "seeds": [
+    46.09510048411591
+   ],
+   "range": [
+    [
+     -71.2279849090102,
+     122.57574823868931
+    ],
+    [
+     -71.2279849090102,
+     122.57574823868931
+    ],
+    [
+     -71.2279849090102,
+     122.57574823868931
+    ]
+   ]
+  },
+  "age": {
+   "rmse_whole_life": 67.5953382541953,
+   "rmse_within_cap": 39.67918456548158,
+   "mae_within_cap": 32.680922357254026,
+   "nasa_per_cut_within_cap": 276.32422507863356,
+   "seeds": [
+    39.67918456548158
+   ],
+   "range": [
+    [
+     -34.50320002712027,
+     72.367254999295
+    ],
+    [
+     -67.06570353458169,
+     76.92954696835382
+    ],
+    [
+     -31.14633432538372,
+     130.79650808373586
+    ]
+   ]
+  },
+  "linear": {
+   "rmse_whole_life": 55.49796703391666,
+   "rmse_within_cap": 18.54182164891131,
+   "mae_within_cap": 14.879983476308256,
+   "nasa_per_cut_within_cap": 11.436182491781883,
+   "seeds": [
+    18.54182164891131
+   ],
+   "range": [
+    [
+     -18.712273771172484,
+     7.710110601946717
+    ],
+    [
+     -29.428698189680162,
+     40.76231093157833
+    ],
+    [
+     -14.363082418187844,
+     125.87747400177936
+    ]
+   ]
+  },
+  "svr": {
+   "rmse_whole_life": 53.749776619028296,
+   "rmse_within_cap": 14.394735118379499,
+   "mae_within_cap": 10.418014075126004,
+   "nasa_per_cut_within_cap": 4.643984568611467,
+   "seeds": [
+    14.394735118379499
+   ],
+   "range": [
+    [
+     -8.094819910396875,
+     7.16819700943168
+    ],
+    [
+     -23.69289817244077,
+     23.648972759943913
+    ],
+    [
+     -18.199082879451062,
+     119.8349019827122
+    ]
+   ]
+  },
+  "lstm": {
+   "rmse_whole_life": 53.906955626472346,
+   "rmse_within_cap": 15.235084717627323,
+   "mae_within_cap": 10.931767306533551,
+   "nasa_per_cut_within_cap": 5.414252580695315,
+   "seeds": [
+    15.331920969248696,
+    15.398610080634192,
+    14.974723102999084
+   ],
+   "range": [
+    [
+     -9.385603249073029,
+     7.384855926036835
+    ],
+    [
+     -22.16567063331604,
+     30.495771646499634
+    ],
+    [
+     -20.313037663698196,
+     119.84475332498552
+    ]
+   ]
+  },
+  "lstm_late_x2": {
+   "rmse_whole_life": 54.931174412979,
+   "rmse_within_cap": 14.425069377145768,
+   "mae_within_cap": 10.125974671150724,
+   "nasa_per_cut_within_cap": 4.712070751089226,
+   "seeds": [
+    14.440187736115845,
+    14.477294230876058,
+    14.357726164445399
+   ],
+   "range": [
+    [
+     -7.415647521615028,
+     9.4897450208664
+    ],
+    [
+     -19.09648734331131,
+     37.14801502227783
+    ],
+    [
+     -16.139078706502914,
+     124.25904583930969
+    ]
+   ]
+  }
+ },
+ "leaky_split": {
+  "rmse_whole_life": 56.55213685663578,
+  "rmse_within_cap": 13.682476612779848,
+  "mae_within_cap": 9.570369201270386,
+  "nasa_per_cut_within_cap": 3.705375289761783
+ },
+ "diagnose": {
+  "group_sizes": {
+   "compressor": 148,
+   "fan": 101
+  },
+  "median_life": {
+   "compressor": 200.5,
+   "fan": 288.0
+  },
+  "at_alarm": {
+   "bypass_ratio": {
+    "engines": 249,
+    "agree": 233,
+    "undecided": 16,
+    "disagree": 0,
+    "compressor": 148,
+    "compressor_agree": 136,
+    "fan": 101,
+    "fan_agree": 97
+   },
+   "nearest_group": {
+    "engines": 249,
+    "agree": 148,
+    "undecided": 0,
+    "disagree": 101,
+    "compressor": 148,
+    "compressor_agree": 148,
+    "fan": 101,
+    "fan_agree": 0
+   }
+  },
+  "by_cycles_left": {
+   "bypass_ratio": {
+    "150": {
+     "engines": 187,
+     "agree": 27,
+     "undecided": 160,
+     "disagree": 0,
+     "compressor": 91,
+     "compressor_agree": 2,
+     "fan": 96,
+     "fan_agree": 25
+    },
+    "125": {
+     "engines": 224,
+     "agree": 55,
+     "undecided": 169,
+     "disagree": 0,
+     "compressor": 125,
+     "compressor_agree": 10,
+     "fan": 99,
+     "fan_agree": 45
+    },
+    "100": {
+     "engines": 245,
+     "agree": 103,
+     "undecided": 141,
+     "disagree": 1,
+     "compressor": 144,
+     "compressor_agree": 33,
+     "fan": 101,
+     "fan_agree": 70
+    },
+    "75": {
+     "engines": 249,
+     "agree": 165,
+     "undecided": 84,
+     "disagree": 0,
+     "compressor": 148,
+     "compressor_agree": 70,
+     "fan": 101,
+     "fan_agree": 95
+    },
+    "50": {
+     "engines": 249,
+     "agree": 226,
+     "undecided": 23,
+     "disagree": 0,
+     "compressor": 148,
+     "compressor_agree": 125,
+     "fan": 101,
+     "fan_agree": 101
+    },
+    "25": {
+     "engines": 249,
+     "agree": 248,
+     "undecided": 1,
+     "disagree": 0,
+     "compressor": 148,
+     "compressor_agree": 147,
+     "fan": 101,
+     "fan_agree": 101
+    },
+    "0": {
+     "engines": 249,
+     "agree": 249,
+     "undecided": 0,
+     "disagree": 0,
+     "compressor": 148,
+     "compressor_agree": 148,
+     "fan": 101,
+     "fan_agree": 101
+    }
+   },
+   "nearest_group": {
+    "150": {
+     "engines": 187,
+     "agree": 91,
+     "undecided": 0,
+     "disagree": 96,
+     "compressor": 91,
+     "compressor_agree": 91,
+     "fan": 96,
+     "fan_agree": 0
+    },
+    "125": {
+     "engines": 224,
+     "agree": 125,
+     "undecided": 0,
+     "disagree": 99,
+     "compressor": 125,
+     "compressor_agree": 125,
+     "fan": 99,
+     "fan_agree": 0
+    },
+    "100": {
+     "engines": 245,
+     "agree": 144,
+     "undecided": 0,
+     "disagree": 101,
+     "compressor": 144,
+     "compressor_agree": 144,
+     "fan": 101,
+     "fan_agree": 0
+    },
+    "75": {
+     "engines": 249,
+     "agree": 150,
+     "undecided": 0,
+     "disagree": 99,
+     "compressor": 148,
+     "compressor_agree": 148,
+     "fan": 101,
+     "fan_agree": 2
+    },
+    "50": {
+     "engines": 249,
+     "agree": 151,
+     "undecided": 0,
+     "disagree": 98,
+     "compressor": 148,
+     "compressor_agree": 148,
+     "fan": 101,
+     "fan_agree": 3
+    },
+    "25": {
+     "engines": 249,
+     "agree": 193,
+     "undecided": 0,
+     "disagree": 56,
+     "compressor": 148,
+     "compressor_agree": 148,
+     "fan": 101,
+     "fan_agree": 45
+    },
+    "0": {
+     "engines": 249,
+     "agree": 249,
+     "undecided": 0,
+     "disagree": 0,
+     "compressor": 148,
+     "compressor_agree": 148,
+     "fan": 101,
+     "fan_agree": 101
+    }
+   }
+  },
+  "one_fault_subset": {
+   "engines": 260,
+   "compressor": 234,
+   "undecided": 26
+  }
+ },
+ "knowing_the_fault": {
+  "rmse_within_cap": {
+   "not told": 14.394735118379499,
+   "called": 14.556401689499621,
+   "best case": 14.35975284955117
+  },
+  "change_when_called": {
+   "change": 0.1616665711201204,
+   "low": -0.03603255351043977,
+   "high": 0.3572586368379356
+  },
+  "change_best_case": {
+   "change": -0.034982268828334995,
+   "low": -0.06555298804709224,
+   "high": -0.005262830465239796
+  }
+ }
+}

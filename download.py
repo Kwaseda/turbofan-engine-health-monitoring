@@ -1,12 +1,14 @@
 """Download NASA's C-MAPSS turbofan data (12 MB) into data/."""
 
 import argparse
+import hashlib
 import io
 import urllib.request
 import zipfile
 from pathlib import Path
 
 URL = "https://data.nasa.gov/docs/legacy/CMAPSSData.zip"
+SHA256 = "74bef434a34db25c7bf72e668ea4cd52afe5f2cf8e44367c55a82bfd91a5a34f"
 SUBSETS = ("FD001", "FD002", "FD003", "FD004")
 FILES = [f"{kind}_{subset}.txt" for subset in SUBSETS for kind in ("train", "test", "RUL")]
 
@@ -31,7 +33,10 @@ def main() -> None:
         print(f"All {len(FILES)} files are already in {folder}")
         return
     with urllib.request.urlopen(URL, timeout=60) as response:
-        extract(response.read(), folder)
+        archive = response.read()
+    if hashlib.sha256(archive).hexdigest() != SHA256:
+        raise SystemExit("NASA's file is not the one this project was built with. Nothing written.")
+    extract(archive, folder)
     print(f"Wrote {len(FILES)} files to {folder}")
 
 
